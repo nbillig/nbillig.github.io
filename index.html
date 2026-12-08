@@ -1029,36 +1029,38 @@
 
     <div class="image-carousel">
 <div class="carousel-track">
-<video class="project-video active" controls muted loop preload="metadata" data-caption="Updated gripper demo.">
+  <video class="project-video active" controls muted loop preload="metadata"
+         data-caption="Updated gripper demo.">
+    <source src="Images/GrabbingTrial.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
 
-          <source src="Images/GrabbingTrial.mp4" type="video/mp4">
+  <video class="project-video" controls muted loop preload="metadata"
+         data-caption="Physical gripper demonstration.">
+    <source src="Images/GripperVideo.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
 
-          Your browser does not support the video tag.
+  <img class="project-image" src="Images/GripperPoster.jpg" alt="Gripper research poster"
+       data-caption="Gripper research poster.">
 
-        </source></video>
-
-  <video class="project-video active" controls muted loop preload="metadata" data-caption="Physical gripper demonstration. Hardware shown reflects the prototype at the time of recording.">
-
-          <source src="Images/GripperVideo.mp4" type="video/mp4">
-
-          Your browser does not support the video tag.
-
-        </source></video>
-
-
-        <img class="project-image" src="Images/GripperPoster.jpg" alt="Research poster summarizing the gripper design and development." data-caption="Research poster summarizing the gripper design and development." loading="lazy">
-
-
-        <img class="project-image" src="Images/CADUpdated.png" alt="CAD view of the gripper assembly. Prototype geometry has changed through design iterations." data-caption="CAD view of the gripper assembly. Prototype geometry has changed through design iterations." loading="lazy">
-
-
-        </div>
-<p class="carousel-caption" aria-live="polite">Physical gripper demonstration. Hardware shown reflects the prototype at the time of recording.</p>
-<div class="carousel-nav">
-<button class="carousel-btn prev-btn" type="button" aria-label="Previous project image or video">❮ Prev</button><span class="carousel-counter">1 / 3</span><button class="carousel-btn next-btn" type="button" aria-label="Next project image or video">Next ❯</button>
+  <img class="project-image" src="Images/CADUpdated.png" alt="Gripper CAD assembly"
+       data-caption="Gripper CAD assembly.">
 </div>
+
+<p class="carousel-caption" aria-live="polite">Updated gripper demo.</p>
+
+<div class="carousel-nav">
+  <button class="carousel-btn prev-btn" type="button">❮ Prev</button>
+  <span class="carousel-counter">1 / 4</span>
+  <button class="carousel-btn next-btn" type="button">Next ❯</button>
+</div>
+
 <div class="thumbnail-strip">
-<button class="thumb-video-placeholder active-thumb" type="button" data-index="0" aria-label="Show video 1">Video</button><img class="thumb-img" src="Images/GripperPoster.jpg" alt="Research poster summarizing the gripper design and development." data-index="1" tabindex="0" role="button"><img class="thumb-img" src="Images/GripperCAD.png" alt="CAD view of the gripper assembly. Prototype geometry has changed through design iterations." data-index="2" tabindex="0" role="button">
+  <button class="thumb-video-placeholder active-thumb" type="button" data-index="0">Video 1</button>
+  <button class="thumb-video-placeholder" type="button" data-index="1">Video 2</button>
+  <img class="thumb-img" src="Images/GripperPoster.jpg" alt="Show poster" data-index="2" tabindex="0" role="button">
+  <img class="thumb-img" src="Images/CADUpdated.png" alt="Show CAD" data-index="3" tabindex="0" role="button">
 </div>
 </div>
 <div class="project-subsection" id="gripper-electronics">
